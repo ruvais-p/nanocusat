@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Nanostructured Materials",
+    "description": "Synthesis and study of functional nanomaterials in forms such as nanoparticles, nanorods, nanoflowers, nanonails, nanofibres, nanomesh, nanopillars, and nanoshells using hydrothermal, combustion, chemical, and microwave methods."
+  },
+  {
+    "title": "Materials for Photocatalytic Water Purification",
+    "description": "Research on semiconductor-based photocatalysts for degradation of dyes, pharmaceuticals, pesticides, and other contaminants in water."
+  },
+  {
+    "title": "Fuel Cell Application",
+    "description": "Development of earth-abundant transition metal based electrocatalysts for HER, OER, and ORR to support practical fuel cell and water-splitting technologies."
+  },
+  {
+    "title": "Sensing",
+    "description": "Development of sensitive and selective platforms for glucose and vitamin sensing for healthcare diagnostics and food quality monitoring."
+  },
+  {
+    "title": "Nanophosphors and Bio-photonic Materials",
+    "description": "Development of biocompatible luminescent nanomaterials for bioimaging and biosensing applications."
+  },
+  {
+    "title": "Transparent Conducting Oxides (TCOs) and Thin Films",
+    "description": "Development of transparent conductive thin films and nanostructured layers for optoelectronic and photovoltaic applications, primarily using spray pyrolysis."
+  },
+  {
+    "title": "Metal Oxide Magnetic Nanoparticles",
+    "description": "Growth and study of Fe3O4, nickel ferrite, dilute magnetic semiconductors, and related systems for magnetic and biomedical applications."
+  },
+  {
+    "title": "Structural Studies of Materials",
+    "description": "Structural elucidation of organic, inorganic, and biological crystalline materials using single crystal XRD, Raman spectroscopy, and infrared spectroscopy."
+  }
+]

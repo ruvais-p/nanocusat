@@ -1,0 +1,596 @@
+{
+  "publications": [
+    {
+      "id": 1,
+      "authors": "Aleena Eldho, Angelin Abraham, M. Junaid Bushiri",
+      "title": "Synthesis of Mn3O4 Nanorods for Photocatalytic Degradation of Crystal Violet Dye",
+      "event": "National Conference on Functional Materials and Applications",
+      "location": "Department of Physics, Cochin University of Science and Technology, Kochi, India",
+      "year": 2024
+    },
+    {
+      "id": 2,
+      "authors": "A.S. Saranya, M. Junaid Bushiri",
+      "title": "Photocatalytic Degradation of Congo Red and Crystal Violet Dyes with Gd3+/Nd3+ Doped CaCO3",
+      "event": "National Conference on Functional Materials and Applications",
+      "location": "CUSAT, Kochi, India",
+      "year": 2024
+    },
+    {
+      "id": 3,
+      "authors": "Abdul Rasheed Paloly, M. Junaid Bushiri",
+      "title": "Effect of Ca Doping on Structural and Photoluminescence Properties of Tin Oxide Thin Films",
+      "event": "National Conference on Functional Materials and Applications",
+      "location": "CUSAT, Kochi, India",
+      "year": 2024
+    },
+    {
+      "id": 4,
+      "authors": "Ebitha Eqbal, M. Junaid Bushiri",
+      "title": "Synthesis of (Ni/Fe/Mn) Doped SnO2 Nano Powder by Combustion Method",
+      "event": "National Conference on Functional Materials and Applications",
+      "location": "CUSAT, Kochi, India",
+      "year": 2024
+    },
+    {
+      "id": 5,
+      "authors": "Martin K Cyriac, Niranjana J S, M. Junaid Bushiri",
+      "title": "Electrochemical Analysis of Solvothermally Grown Hematite Nanorods and Nanoparticles",
+      "event": "International Conference on Advanced Materials, Devices and Technologies (ICAMDT)",
+      "location": "S.V. University, Tirupati, India",
+      "year": 2023
+    },
+    {
+      "id": 6,
+      "authors": "Niranjana J S, M. Junaid Bushiri",
+      "title": "Removal of Naphthol Blue Black with rGO/Fe3O4 Nanoparticles",
+      "event": "ICAMDT",
+      "location": "Tirupati, India",
+      "year": 2023
+    },
+    {
+      "id": 7,
+      "authors": "Haseena Koyakutty, M. Junaid Bushiri",
+      "title": "Non-Enzymatic Glucose Sensing with Ni/NiO Nanocomposite",
+      "event": "Frontiers in Chemical Sciences (FCS)",
+      "location": "University of Calicut",
+      "year": 2023
+    },
+    {
+      "id": 8,
+      "authors": "Haseena Koyakutty, M. Junaid Bushiri",
+      "title": "Non-Enzymatic Glucose Oxidation in Alkaline Media Using Ni/NiO Nanocomposite",
+      "event": "Science and Technology of Advanced Materials (STAM)",
+      "location": "Mar Athanasius College, Kerala",
+      "year": 2023
+    },
+    {
+      "id": 9,
+      "authors": "Angelin Abraham, M. Junaid Bushiri",
+      "title": "Growth of WO3 Nanowires for Adsorption of Crystal Dyes",
+      "event": "MATCON 2023",
+      "location": "CUSAT, Kochi",
+      "year": 2023
+    },
+    {
+      "id": 10,
+      "authors": "Niranjana J S, M. Junaid Bushiri",
+      "title": "rGO/Fe3O4 Nanoparticles for Quantification of Vitamin C in Food Samples",
+      "event": "ICFMAT",
+      "location": "Central University of Kerala",
+      "year": 2023
+    },
+    {
+      "id": 11,
+      "authors": "Sajan P, Ihsan Ahmed K, M. Junaid Bushiri",
+      "title": "Solvo-Hydrothermal Growth of MoS2 Nanoflakes",
+      "event": "NSAFM",
+      "location": "University of Kerala",
+      "year": 2022
+    },
+    {
+      "id": 12,
+      "authors": "Saranya S, M. Junaid Bushiri",
+      "title": "Improved Photocatalytic Property of Gd Doped Calcium Carbonate Nanoparticles",
+      "event": "NSAFM",
+      "location": "University of Kerala",
+      "year": 2022
+    },
+    {
+      "id": 13,
+      "authors": "Ihsan Ahmed K, Sajan P, Bini B Nair, M. Junaid Bushiri",
+      "title": "Luminescence Characteristics of ZnS Microspheres",
+      "event": "International Online Conference on Material Science and Technology",
+      "location": "MG University, Kottayam",
+      "year": 2021
+    },
+    {
+      "id": 14,
+      "authors": "Beena Mol, Lisha Raghavan, Krishnasagar C K, Indra Sulaniya, D. Kanjilal, M. Junaid Bushiri",
+      "title": "Structural and Morphological Variation in Plasma Polymerized Eucalyptus Oil Thin Films",
+      "event": "ICNIB 2019",
+      "location": "IGCAR, Chennai",
+      "year": 2019
+    },
+    {
+      "id": 15,
+      "authors": "Niranjana J S, Divya N G, Krishnasagar C K, M. Junaid Bushiri",
+      "title": "Fe3O4/α-Fe2O3 Nanoparticles for Sensing of Formaldehyde",
+      "event": "Nanomaterials Conference",
+      "location": "Alagappa University",
+      "year": 2019
+    },
+    {
+      "id": 16,
+      "authors": "Beena Mol, Ansar Beeran, Prabha Prakash, M. Junaid Bushiri",
+      "title": "Synthesis of Superparamagnetic AgFeO2 Nanocomposite",
+      "event": "Optoelectronic and Nano Materials Conference",
+      "location": "CUSAT",
+      "year": 2019
+    },
+    {
+      "id": 17,
+      "authors": "M. Girish, Neravathu G Divya, M. Junaid Bushiri",
+      "title": "Electrochromic Study of Tungsten Oxide Thin Films",
+      "event": "Optoelectronic Conference",
+      "location": "CUSAT",
+      "year": 2019
+    },
+    {
+      "id": 18,
+      "authors": "Krishnasagar C K, M. Junaid Bushiri",
+      "title": "Photocatalytic Degradation Using Zinc Stannate Nanoparticles",
+      "event": "Optoelectronic Conference",
+      "location": "CUSAT",
+      "year": 2019
+    },
+    {
+      "id": 19,
+      "authors": "Abdul Rasheed Paloly, M. Satheesh, M. Junaid Bushiri",
+      "title": "Photoluminescence Emission from Tin Oxide Thin Films",
+      "event": "Optoelectronic Conference",
+      "location": "CUSAT",
+      "year": 2019
+    },
+    {
+      "id": 20,
+      "authors": "Divya Neravathu, M. Junaid Bushiri",
+      "title": "Superparamagnetic ZnFe2O4 Nanoparticles for Biological Applications",
+      "event": "Optoelectronic Conference",
+      "location": "CUSAT",
+      "year": 2019
+    },
+    {
+      "id": 26,
+      "authors": "R. Vinod, M. Junaid Bushiri",
+      "title": "Optical and Magnetic Studies of ZnO:Mn Nanorods",
+      "event": "International Conference on Optoelectronic Materials and Thin Films for Advanced Technology",
+      "location": "CUSAT, Kochi, India",
+      "year": 2015
+    },
+    {
+      "id": 27,
+      "authors": "R. Vinod, S. Agouram, M. Junaid Bushiri",
+      "title": "Optical Properties of ZnO:Pb Nanoparticles",
+      "event": "International Conference on Energy Harvesting, Storage and Conversion",
+      "location": "CUSAT, Kochi, India",
+      "year": 2015
+    },
+    {
+      "id": 28,
+      "authors": "Abdul Rasheed Paloly, M. Junaid Bushiri",
+      "title": "Optical Transmittance Studies of Tin Oxide Thin Films",
+      "event": "International Conference on Energy Harvesting, Storage and Conversion",
+      "location": "CUSAT, Kochi, India",
+      "year": 2015
+    },
+    {
+      "id": 29,
+      "authors": "M. Satheesh, M. Junaid Bushiri",
+      "title": "Pb(II) Adsorption Study Using Maghemite Nanoparticles",
+      "event": "International Conference on Energy Harvesting, Storage and Conversion",
+      "location": "CUSAT, Kochi, India",
+      "year": 2015
+    },
+    {
+      "id": 30,
+      "authors": "Shyama George K, Zeenath K, Abdul Rasheed Paloly, Satheesh M, M. Junaid Bushiri",
+      "title": "Effect of Precursor Molarity and Temperature on SnO2 Thin Films",
+      "event": "NSAMS 2014",
+      "location": "M.S University, Tamil Nadu, India",
+      "year": 2014
+    },
+    {
+      "id": 31,
+      "authors": "Resmi M, M. Junaid Bushiri",
+      "title": "Vibrational Spectral Studies of Calcium Oxalate Urinary Stones",
+      "event": "International Conference on Perspectives in Vibrational Spectroscopy",
+      "location": "Thiruvananthapuram, India",
+      "year": 2014
+    },
+    {
+      "id": 32,
+      "authors": "R. Vinod, M. Junaid Bushiri",
+      "title": "Magnetic Studies of ZnO:Mn Nanorods",
+      "event": "National Conference on Nanophotonics",
+      "location": "Bharathidasan University, India",
+      "year": 2014
+    },
+    {
+      "id": 33,
+      "authors": "M. Satheesh, M. Junaid Bushiri",
+      "title": "Magnetic Studies of Maghemite Nanoparticles",
+      "event": "National Conference on Nanophotonics",
+      "location": "Bharathidasan University, India",
+      "year": 2014
+    },
+    {
+      "id": 34,
+      "authors": "Resmi M, M. Junaid Bushiri",
+      "title": "Powder XRD Characterization of Urinary Stones",
+      "event": "National Seminar on Crystalline Solids",
+      "location": "Tamil Nadu, India",
+      "year": 2014
+    },
+    {
+      "id": 35,
+      "authors": "Sajan P, R. Vinod, K. R. Nithin Raj, M. Junaid Bushiri",
+      "title": "Grain Size Engineering of ZnS Quantum Dots",
+      "event": "Nano India 2013",
+      "location": "NIIST, Thiruvananthapuram, India",
+      "year": 2013
+    },
+    {
+      "id": 36,
+      "authors": "Sajan P, R. Vinod, M. Junaid Bushiri",
+      "title": "Optical Properties of ZnS Quantum Dots",
+      "event": "Recent Trends in Electronics and Instrumentation",
+      "location": "Coimbatore, India",
+      "year": 2013
+    },
+    {
+      "id": 37,
+      "authors": "Abdul Rasheed Paloly, M. Junaid Bushiri",
+      "title": "Optical Band Gap of SnO2 Thin Films",
+      "event": "Innovative Trends in Materials Science",
+      "location": "Tamil Nadu, India",
+      "year": 2013
+    },
+    {
+      "id": 38,
+      "authors": "R. Vinod, Sajan P, M. Junaid Bushiri",
+      "title": "Ni Doped ZnO Nanoflowers",
+      "event": "Innovative Trends in Materials Science",
+      "location": "Tamil Nadu, India",
+      "year": 2013
+    },
+    {
+      "id": 39,
+      "authors": "Bini B Nair, Shajira P S, A. A. Sudhakaran, M. Junaid Bushiri",
+      "title": "Photodegradation of Methyl Orange Using ZnO",
+      "event": "International Conference on Green Technology",
+      "location": "SASTRA University, India",
+      "year": 2013
+    },
+    {
+      "id": 40,
+      "authors": "Sajan P, R. Vinod, M. Junaid Bushiri",
+      "title": "Optical Studies of Nanocrystalline ZnS",
+      "event": "OMTAT 2013",
+      "location": "CUSAT, Kochi, India",
+      "year": 2013
+    },
+    {
+      "id": 41,
+      "authors": "Bini B Nair, Shajira P S, Jayasree R S, M. Junaid Bushiri",
+      "title": "Photoluminescence Analysis of Co-doped ZnO Nanomaterials",
+      "event": "OMTAT 2013",
+      "location": "CUSAT, Kochi, India",
+      "year": 2013
+    },
+    {
+      "id": 42,
+      "authors": "Shajira P S, Bini B Nair, M. Junaid Bushiri",
+      "title": "Effect of Mg Doping on SnO2 Nanoparticles",
+      "event": "OMTAT 2013",
+      "location": "CUSAT, Kochi, India",
+      "year": 2013
+    },
+    {
+      "id": 43,
+      "authors": "R. Vinod, P. Sajan, M. Junaid Bushiri",
+      "title": "Photoluminescence and Raman Studies of Mn Doped ZnO Nanorods",
+      "event": "OMTAT 2013",
+      "location": "CUSAT, Kochi, India",
+      "year": 2013
+    },
+    {
+      "id": 44,
+      "authors": "M. Junaid Bushiri, V. Gopakumar",
+      "title": "Photoluminescence Studies of ZnO Thin Films",
+      "event": "National Conference on Physics of New Materials",
+      "location": "Tamil Nadu, India",
+      "year": 2012
+    },
+    {
+      "id": 45,
+      "authors": "Azhar, M. Junaid Bushiri",
+      "title": "Visible Luminescence Studies of Cu Doped ZnO Nanoparticles",
+      "event": "NCAMS-12",
+      "location": "Annamalai University, India",
+      "year": 2012
+    },
+    {
+      "id": 46,
+      "authors": "Kochuthresia, M. Junaid Bushiri",
+      "title": "Raman Spectral Studies of Nd(IO3)3",
+      "event": "Spectrum 2012",
+      "location": "Kerala, India",
+      "year": 2012
+    },
+    {
+      "id": 47,
+      "authors": "V. Ganeshchandra Prabhu, M. Junaid Bushiri",
+      "title": "Magnetic Studies of Ni Nanoparticles",
+      "event": "BAMHT",
+      "location": "Tirupati, India",
+      "year": 2012
+    },
+    {
+      "id": 48,
+      "authors": "Bini B Nair, M. Junaid Bushiri",
+      "title": "Photoluminescence Investigation of Mn Doped ZnO",
+      "event": "BAMHT",
+      "location": "Tirupati, India",
+      "year": 2012
+    },
+    {
+      "id": 49,
+      "authors": "Shajira P S, M. Junaid Bushiri",
+      "title": "Synthesis of SnO2 Nano Powder",
+      "event": "BAMHT",
+      "location": "Tirupati, India",
+      "year": 2012
+    },
+    {
+      "id": 50,
+      "authors": "K. S. Jagadeesh, M. Junaid Bushiri",
+      "title": "Effect of Calcination Temperature on Nano MgO",
+      "event": "ANM-2012",
+      "location": "Periyar University, India",
+      "year": 2012
+    },
+    {
+      "id": 51,
+      "authors": "V. Ganeshchandra Prabhu, M. Junaid Bushiri",
+      "title": "Synthesis of Nano Ni/NiO Composite",
+      "event": "National Conference on Advanced Nanomaterials",
+      "location": "Periyar University, Salem, India",
+      "year": 2012
+    },
+    {
+      "id": 52,
+      "authors": "R. Vinod, P. Sajan, M. Junaid Bushiri",
+      "title": "Synthesis of Flower-like ZnO Nanorods",
+      "event": "National Symposium on Advances in Material Science and Technology",
+      "location": "Gujarat University, Ahmedabad, India",
+      "year": 2012
+    },
+    {
+      "id": 53,
+      "authors": "Sajan P, R. Vinod, M. Junaid Bushiri",
+      "title": "Synthesis of Manganese Oxide Nanostructures",
+      "event": "National Symposium on Advances in Material Science and Technology",
+      "location": "Gujarat University, Ahmedabad, India",
+      "year": 2012
+    },
+    {
+      "id": 54,
+      "authors": "M. Junaid Bushiri, Jayanthi J L",
+      "title": "Photoluminescence Studies of ZnO and Li-doped ZnO Nanocrystals",
+      "event": "National Seminar on Advances in Materials Science",
+      "location": "M.S. University, Tirunelveli, India",
+      "year": 2012
+    },
+    {
+      "id": 55,
+      "authors": "Shajira P S, M. Junaid Bushiri",
+      "title": "Broad Visible Emission from SnO2 Nanopowder",
+      "event": "International Conference on Frontiers in Nanoscience and Technology",
+      "location": "CUSAT, Kochi, India",
+      "year": 2011
+    },
+    {
+      "id": 56,
+      "authors": "M. Junaid Bushiri, R. Abhilashkumar, N. K. Kavitharaj, Kaleysaraj",
+      "title": "Crystallization of Heme Protein from Seteria Digitata",
+      "event": "National Seminar on Crystal Growth",
+      "location": "Tirunelveli, India",
+      "year": 2011
+    },
+    {
+      "id": 57,
+      "authors": "Kochuthresia T C, M. Junaid Bushiri, C. Y. Panicker, V. K. Vaidyan",
+      "title": "Structure of Solution Grown Barium Bromate Monohydrate",
+      "event": "National Seminar on Recent Trends in Physics",
+      "location": "Sivakasi, India",
+      "year": 2010
+    },
+    {
+      "id": 58,
+      "authors": "M. Junaid Bushiri, V. Gopakumar, R. Jayakrishnan, C. S. Kartha, K. P. Vijayakumar",
+      "title": "Emission Characteristics of Mn Doped ZnO Phosphor Thin Films",
+      "event": "National Conference on Phosphors and Applications",
+      "location": "Bangalore, India",
+      "year": 2010
+    },
+    {
+      "id": 59,
+      "authors": "M. Junaid Bushiri, V. Gopakumar, V. K. Vaidyan",
+      "title": "Spray Pyrolysis as Nanocrystalline Film Growth Technique",
+      "event": "National Seminar on Nanoscience and Technology",
+      "location": "Kollam, India",
+      "year": 2009
+    },
+    {
+      "id": 60,
+      "authors": "M. Junaid Bushiri, V. Gopakumar, V. K. Vaidyan",
+      "title": "Emission Characteristics of ZnO Semiconductor Thin Films",
+      "event": "National Seminar on Advanced Materials",
+      "location": "Tirunelveli, India",
+      "year": 2008
+    },
+    {
+      "id": 61,
+      "authors": "M. Junaid Bushiri, V. Vinitha, V. Gopakumar, V. K. Vaidyan",
+      "title": "Temperature-dependent Sheet Resistance of ZnO Thin Films",
+      "event": "SMART 2007 Conference",
+      "location": "Tirupati, India",
+      "year": 2007
+    },
+    {
+      "id": 62,
+      "authors": "M. Junaid Bushiri, V. Gopakumar, R. S. Jayasree, V. K. Vaidyan",
+      "title": "Photoluminescence Emission Characteristics of ZnO Thin Films",
+      "event": "Photonics 2006",
+      "location": "University of Hyderabad, India",
+      "year": 2006
+    },
+    {
+      "id": 63,
+      "authors": "Saji Chacko, M. Junaid Bushiri, V. K. Vaidyan",
+      "title": "Near Band Edge Emission of SnO2 Thin Films",
+      "event": "Photonics 2006",
+      "location": "University of Hyderabad, India",
+      "year": 2006
+    },
+    {
+      "id": 64,
+      "authors": "Saji Chacko, M. Junaid Bushiri, V. K. Vaidyan",
+      "title": "Growth and Surface Characterization of Tin Oxide Thin Films",
+      "event": "Electron Microscopy Society Conference",
+      "location": "Trivandrum, India",
+      "year": 2006
+    },
+    {
+      "id": 65,
+      "authors": "M. Junaid Bushiri, Jayanthi J L, V. K. Vaidyan",
+      "title": "Effect of Li Doping on ZnO Nanoparticles",
+      "event": "National Conference on Ceramics and Advanced Materials",
+      "location": "Kurnool, India",
+      "year": 2006
+    },
+    {
+      "id": 66,
+      "authors": "Saji Chacko, M. Junaid Bushiri, V. K. Vaidyan",
+      "title": "Temperature-dependent Sheet Resistance in SnO2 Films",
+      "event": "National Seminar on Advanced Materials",
+      "location": "Tirunelveli, India",
+      "year": 2006
+    },
+    {
+      "id": 67,
+      "authors": "S. Chacko, Manoj P K, K. G. Gopchandran, V. Rakhesh, M. Junaid Bushiri, V. K. Vaidyan",
+      "title": "Effect of Dopant Concentration on ZnO Films",
+      "event": "Modern Trends in Materials Science",
+      "location": "University of Calicut, India",
+      "year": 2005
+    },
+    {
+      "id": 68,
+      "authors": "V. Rakhesh, M. Junaid Bushiri, R. S. Jayasree, V. K. Vaidyan",
+      "title": "Annealing Effects on ZnO Films",
+      "event": "Conference on Application-oriented Nanomaterials",
+      "location": "Alagappa University, India",
+      "year": 2005
+    },
+    {
+      "id": 69,
+      "authors": "K. Jayakumar, M. Junaid Bushiri",
+      "title": "Vibrational Spectroscopic Studies of Honey Sugar",
+      "event": "National Seminar on Lasers in Technology",
+      "location": "Trichy, India",
+      "year": 2005
+    },
+    {
+      "id": 70,
+      "authors": "M. Junaid Bushiri, P. K. Manoj, C. J. Antony",
+      "title": "Structural Studies of Hydrazine Bromate",
+      "event": "National Laser Symposium",
+      "location": "BARC, Mumbai, India",
+      "year": 2005
+    },
+    {
+      "id": 71,
+      "authors": "Rakesh V, M. Junaid Bushiri, R. S. Jayasree, V. K. Vaidyan",
+      "title": "Photoluminescence of ZnO Films",
+      "event": "National Laser Symposium",
+      "location": "BARC, Mumbai, India",
+      "year": 2005
+    },
+    {
+      "id": 72,
+      "authors": "M. Junaid Bushiri, K. Kosugi, N. Nishi",
+      "title": "Magnetic Properties of Nanocrystalline Compounds",
+      "event": "International Symposium on Functional Nanomaterials",
+      "location": "Japan",
+      "year": 2003
+    },
+    {
+      "id": 73,
+      "authors": "K. Kosugi, K. Hino, M. Junaid Bushiri, N. Nishi, T. Yokoyama",
+      "title": "Structural Study of CoC2 Nanoparticles",
+      "event": "International Symposium on Functional Nanomaterials",
+      "location": "Japan",
+      "year": 2003
+    },
+    {
+      "id": 74,
+      "authors": "M. Junaid Bushiri, V. P. Mahadevan Pillai, V. U. Nayar",
+      "title": "Vibrational Spectra of Phosphate Compounds",
+      "event": "National Laser Symposium",
+      "location": "Thiruvananthapuram, India",
+      "year": 2002
+    },
+    {
+      "id": 75,
+      "authors": "M. Junaid Bushiri, K. Jayakumar, V. U. Nayar, G. Keresztury, K. B. R. Varma",
+      "title": "Vibrational Spectra of Fish Scales",
+      "event": "National Laser Symposium",
+      "location": "Thiruvananthapuram, India",
+      "year": 2002
+    },
+    {
+      "id": 76,
+      "authors": "R. S. Jayasree, M. Junaid Bushiri, V. U. Nayar",
+      "title": "Infrared and Raman Spectroscopy of Bromate Compounds",
+      "event": "National Laser Symposium",
+      "location": "Thiruvananthapuram, India",
+      "year": 2002
+    },
+    {
+      "id": 77,
+      "authors": "R. S. Jayasree, V. Vivek, M. Junaid Bushiri, A. K. Gupta, V. U. Nayar",
+      "title": "Characterization of Sialolith",
+      "event": "Seminar on Spectroscopy",
+      "location": "Kerala University, India",
+      "year": 2001
+    },
+    {
+      "id": 78,
+      "authors": "M. Junaid Bushiri, V. U. Nayar, K. Byrappa, G. Keresztury",
+      "title": "FT Raman and FTIR Spectra of Phosphate Compounds",
+      "event": "National Laser Symposium",
+      "location": "IIT Kanpur, India",
+      "year": 1998
+    },
+    {
+      "id": 79,
+      "authors": "V. P. Mahadevan Pillai, M. Junaid Bushiri, V. U. Nayar",
+      "title": "Infrared and Raman Spectra of Chemical Compounds",
+      "event": "Kerala Science Congress",
+      "location": "Kerala, India",
+      "year": 1997
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "head": {
+    "name": "Prof. M. Junaid Bushiri",
+    "role": "Vice Chancellor (i/c), CUSAT & Former Head, Department of Physics",
+    "email": "junaidbushiri@cusat.ac.in"
+  },
+  "scholars": [
+    {
+      "name": "Annet Anna Thomas",
+      "topic": "Perovskite based oxides for oxygen and hydrogen electrocatalysis and its application in Zinc-Air Batteries",
+      "image": "/Annet.jpg"
+    },
+    {
+      "name": "Anupama A",
+      "topic": "Engineering of nanofunctional materials for biological and energy applications",
+      "image": "/Anupama.jpg"
+    },
+    {
+      "name": "Hari Narayanan V",
+      "topic": "Thin films for optoelectronic applications",
+      "image": "/Hari_narayanan.jpg"
+    },
+    {
+      "name": "Muhammed Anees P",
+      "topic": "Functional materials for fuel cell application",
+      "image": "/Anees.jpg"
+    }
+  ],
+  "phd_alumni": [
+    {
+      "name": "Haseena Koyakutty",
+      "thesis": "Solution combustion synthesis of nickel-based nano, micro, and heterostructures for electrocatalytic oxygen evolution reaction and non-enzymatic glucose sensing",
+      "image": "/haseena.jpg"
+    },
+    {
+      "name": "Angelin Abraham",
+      "thesis": "Catalyzing Hydrogen Evolution Reaction as a function of crystallographic phases of tungsten oxide (WO3)",
+      "image": "/angelin.jpg"
+    },
+    {
+      "name": "Niranjana S",
+      "thesis": "Synthesis of multilayered graphene/Fe3O4 nanocomposite for electrochemical and adsorption applications",
+      "image": "/niranjana .jpg"
+    },
+    {
+      "name": "Bini B Nair",
+      "thesis": "Crystal growth of ZnO nanostructures for photocatalytic applications",
+      "image": "/bini.jpg"
+    },
+    {
+      "name": "Beena Mol",
+      "thesis": "Plasma polymerized thin films and Fe3O4 nanoparticles for magnetic hyperthermia applications",
+      "image": "/beena.jpg"
+    },
+    {
+      "name": "Krishna Sagar C K",
+      "thesis": "Photoluminescence studies of europium doped ZnS and Zn2SnO4 nanostructures for bioimaging",
+      "image": "/Krishna.jpg"
+    },
+    {
+      "name": "Divya N G",
+      "thesis": "Growth of α-Fe2O3 and electrochemical sensing using graphene hybrid nanomaterials",
+      "image": "/Divya.jpg"
+    },
+    {
+      "name": "Abdul Rasheed Paloly",
+      "thesis": "Growth of multifunctional tin oxide nano thin films by spray pyrolysis",
+      "image": "/Abdul.jpg"
+    },
+    {
+      "name": "Satheesh M",
+      "thesis": "Magnetic properties of iron oxide in graphitic matrix",
+      "image": "/Satheesh .jpg"
+    },
+    {
+      "name": "Ganesh Chandra Prabhu V",
+      "thesis": "Magnetic and photocatalytic studies of Ni/NiO nanocomposites",
+      "image": "/Ganesh.png"
+    },
+    {
+      "name": "Vinod R",
+      "thesis": "Photoluminescence investigation of doped ZnO nanostructures",
+      "image": "/Vinod.jpg"
+    },
+    {
+      "name": "Sajan P",
+      "thesis": "Growth and photoluminescence studies of ZnS nanostructures for bioimaging",
+      "image": "/Sajan.jpg"
+    }
+  ],
+  "mphil_guided": [
+    {
+      "name": "Saranya A S",
+      "title": "Solvothermal growth of CaCO3 and Gd-doped CaCO3 for photocatalytic applications"
+    },
+    {
+      "name": "Jincy C P",
+      "title": "Properties of NiO thin films grown by spray pyrolysis"
+    },
+    {
+      "name": "Sachin Ajith",
+      "title": "Spectroscopic analysis of caries affected human teeth"
+    },
+    {
+      "name": "Sukanya K B",
+      "title": "Synthesis of ZnS co-doped with cerium and copper"
+    },
+    {
+      "name": "Saranya R Menon",
+      "title": "Hydrogen storage material ZnV2O4 and dye adsorption efficiency"
+    },
+    {
+      "name": "Paxy George",
+      "title": "Synthesis of tungstic acid and tungsten oxide nanorods"
+    },
+    {
+      "name": "Reshmi M",
+      "title": "Raman spectral studies of kidney stones"
+    },
+    {
+      "name": "Ebitha Eqbal",
+      "title": "Spectroscopic investigation of phosphate compounds"
+    },
+    {
+      "name": "Subash Gopi",
+      "title": "Dielectric properties of nanocrystalline MgO"
+    },
+    {
+      "name": "Jayanthi J L",
+      "title": "Photoluminescence of ZnO nanocrystals"
+    },
+    {
+      "name": "Vinitha V",
+      "title": "Sheet resistance studies of ZnO thin films"
+    },
+    {
+      "name": "Ajeendran G",
+      "title": "Spectroscopic studies of Centella asiatica"
+    }
+  ],
+  "postdoctoral_mentoring": [
+    {
+      "name": "Dr. Ebitha Eqbal"
+    },
+    {
+      "name": "Dr. Sajan P"
+    },
+    {
+      "name": "Dr. Girish"
+    }
+  ]
+}

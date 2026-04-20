@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Automated spray pyrolysis system (Holmarc)",
+    "status": "Operational"
+  },
+  {
+    "name": "Hot air oven up to 400 °C (Indfurr)",
+    "status": "Operational"
+  },
+  {
+    "name": "Centrifuge (KEMI)",
+    "status": "Operational"
+  },
+  {
+    "name": "Vacuum deposition unit (HINDHIVAC)",
+    "status": "Operational"
+  },
+  {
+    "name": "Solar simulator (PET PHOTOEMISSION)",
+    "status": "Operational"
+  }
+]
